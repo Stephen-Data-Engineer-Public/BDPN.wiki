@@ -1,18 +1,13 @@
 # Welcome to the BDPN DATA WAREHOUSE Centralized Catalog!
 
 ------
-**Primary Datasets**
 
-**Secondary Datasets**
+**Primary Datasets:** core data sources 
 
-**Daily ETL**
+**Secondary Datasets:** derived or specialized sources
 
-**Databases**
+**Data Warehouse Processes:** ETL pipelines, refresh schedules
 
-**Tables**
+**Databases / Tables / Views:** where the raw and transformed data lives
 
-**Views**
-
-**SSRS Reports**
-
-**PowerBI Reports**
+**Reports / SSRS / PowerBI:** curated reporting outputs
