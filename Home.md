@@ -1,12 +1,14 @@
 # Welcome to the BDPN DATA WAREHOUSE Centralized Catalog!
 
 ------
+**Daily ETL*
+
 **Databases**
 
 **Tables**
 
 **Views**
 
-**RPT03 Reports**
+**SSRS Reports**
 
 **PowerBI Reports**
