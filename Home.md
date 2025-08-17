@@ -8,7 +8,7 @@
 
 **Data Warehouse Processes:**
    
-  - **Daily ETL Jobs*
+  - **Daily ETL Jobs**
 
   - **Monthly ETL Jobs**
 
