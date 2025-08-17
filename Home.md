@@ -2,16 +2,22 @@
 
 ------
 
-**Primary Datasets:** core data sources 
+**Primary Datasets:**
 
-**Secondary Datasets:** derived or specialized sources
+**Secondary Datasets:**
 
-**Data Warehouse Processes:** ETL pipelines, refresh schedules
+**Data Warehouse Processes:**
 
-**Databases:**
+**Storage Layer**
+   
+   -**Databases**
 
    - **Tables**
 
    - **Views**
 
-**Reports / SSRS / PowerBI:** curated reporting outputs
+**Reports:**
+
+   -**SSRS** 
+   
+   -**PowerBI** 
