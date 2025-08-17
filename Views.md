@@ -1,4 +1,6 @@
-# V_C_SalesSummary
+
+-----------------------------------------------
+## V_C_SalesSummary
 
 **Description:**
  
@@ -16,4 +18,5 @@ QuantitySold | Summed from line-item quantities in SalesDetail | Number of units
 NetSalesAmount | Calculated: UnitPrice * Quantity - Discounts | Net sales revenue after discounts | Shown in currency format, 2 decimals
 Region | Derived via join with Customer.RegionCode → RegionName | Geographic sales region | Grouping field in dashboards/reports
 
+-------------------------------
 
