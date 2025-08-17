@@ -2,11 +2,11 @@
 
 ------
 
-#### **Primary Datasets:**
+### **Primary Datasets:**
 
-#### **Secondary Datasets:**
+### **Secondary Datasets:**
 
-#### **Data Warehouse Processes:**
+### **Data Warehouse Processes:**
    
   - **Daily ETL Jobs**
 
@@ -14,7 +14,7 @@
 
   - **Refresh Schedules**
 
-#### **Storage Layer:**
+### **Storage Layer:**
    
    - **Databases**
 
@@ -22,7 +22,7 @@
 
    - **Views**
 
-#### **Reports:**
+### **Reports:**
 
    - **SSRS** 
    
