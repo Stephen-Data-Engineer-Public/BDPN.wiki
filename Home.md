@@ -9,7 +9,9 @@
 **Data Warehouse Processes:** ETL pipelines, refresh schedules
 
 **Databases:**
- -**Tables**
- -**Views**
+
+   .**Tables**
+
+   .**Views**
 
 **Reports / SSRS / PowerBI:** curated reporting outputs
