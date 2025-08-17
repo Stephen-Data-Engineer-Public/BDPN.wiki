@@ -7,7 +7,7 @@
 vw_SalesSummary view aggregates transactional sales data for reporting. It combines primary sales tables with reference data for customers and products. The view is used primarily by finance and BI teams for trend analysis and performance dashboards.</p>
 
 
-Column Name | Source Transformation | Enterprise Definition | Presentation Notes
+Column Name | Source Layer| Enterprise Layer| Presentation Layer
 -- | -- | -- | --
 SaleDate | Converted from OrderDate (datetime → date only) | The calendar date the sale occurred | Displayed in YYYY-MM-DD format
 CustomerID | Directly mapped from source Customer.CustomerID | Unique identifier for the customer | Often hidden in reports, used as a key
