@@ -10,7 +10,7 @@
 
 **Storage Layer**
    
-   -**Databases**
+   - **Databases**
 
    - **Tables**
 
@@ -18,6 +18,6 @@
 
 **Reports:**
 
-   -**SSRS** 
+   - **SSRS** 
    
-   -**PowerBI** 
+   - **PowerBI** 
