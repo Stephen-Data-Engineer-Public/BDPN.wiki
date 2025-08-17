@@ -12,7 +12,7 @@
 
   - **Monthly ETL Jobs**
 
-**Storage Layer**
+**Storage Layer:**
    
    - **Databases**
 
