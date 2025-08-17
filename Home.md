@@ -8,6 +8,8 @@
 
 **Data Warehouse Processes:** ETL pipelines, refresh schedules
 
-**Databases / Tables / Views:** where the raw and transformed data lives
+**Databases:**
+ -**Tables**
+ -**Views**
 
 **Reports / SSRS / PowerBI:** curated reporting outputs
