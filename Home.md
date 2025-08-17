@@ -10,8 +10,8 @@
 
 **Databases:**
 
-   .**Tables**
+   - **Tables**
 
-   .**Views**
+   - **Views**
 
 **Reports / SSRS / PowerBI:** curated reporting outputs
