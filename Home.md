@@ -7,6 +7,10 @@
 **Secondary Datasets:**
 
 **Data Warehouse Processes:**
+   
+  - **Daily ETL Jobs*
+
+  - **Monthly ETL Jobs**
 
 **Storage Layer**
    
